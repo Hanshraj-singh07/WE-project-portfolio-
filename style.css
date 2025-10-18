@@ -1,0 +1,216 @@
+/* General Styles */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background: #f5f7fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+header, footer {
+  background: #1e88e5;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Page 1: ID Selectors */
+#header { background: #1565c0; }
+#title { font-size: 2.5em; }
+#subtitle { font-size: 1.1em; }
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 20px; /* space between image and text */
+    max-width: 700px;
+    margin: 25px auto;
+}
+
+.profile-img {
+    width: 160px;       
+    height: 160px;     
+    object-fit: cover;  
+    border-radius: 50%; 
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+/* #about-text { max-width: 600px; margin: 20px auto; } */
+/* My Goal Section Styling */
+   #my-goal {
+    background-color: #f9f9f9;
+    color: #222;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    max-width: 700px;
+    margin: 30px auto;
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+}
+#my-goal-1 h2 {
+    color: #1a73e8;
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+#my-goal-1 p {
+    font-size: 16px;
+    text-align: justify;
+}
+
+
+#footer { background: #0d47a1; }
+
+/* Page 2: Class Selectors */
+/* ---------- Skills Section ---------- */
+/* Base styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+
+/* Section styling */
+.skills-section {
+  padding: 50px 20px;
+  background-color: #fff;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2em;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+/* Grid layout */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Skill cards */
+.skill-card {
+  background-color: #fafafa;
+  border-radius: 10px;
+  padding: 20px;
+  color: #333;
+  font-weight: 500;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* Highlighted cards */
+.skill-card.highlight {
+  background-color: #fff;
+  border: 2px solid #007bff;
+}
+
+.skill-icon {
+  font-size: 40px;
+  color: #007bff;
+  margin-bottom: 10px;
+}
+
+/* Hover effect */
+.skill-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 12px rgba(0,0,0,0.15);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .skills-grid {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  }
+
+  .skill-icon {
+    font-size: 2.4em;
+  }
+}
+
+.footer { background: #0277bd; }
+/* ---------- Education Section ---------- */
+#edu-title {
+  font-size: 24px;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #333;
+}
+
+#edu-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.edu-box {
+  width: 300px;
+  min-height: 300px;
+  background-color: #f9f9f9;
+  border-left: 5px solid #1976d2;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+  transition: transform 0.3s ease;
+}
+
+.edu-box:hover {
+  transform: translateY(-5px);
+}
+
+.edu-box h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #1976d2;
+}
+
+.edu-box p {
+  margin: 5px 0;
+  font-size: 14px;
+  color: #444;
+}
+
+/* Page 3: Tag Selectors */
+h1, h2, p, ul, li, form, input, textarea, button, label, footer {
+  margin: 10px auto;
+  display: block;
+  width: fit-content;
+}
+input, textarea {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 8px;
+}
+button {
+  background: #1e88e5;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+button:hover {
+  background: #1565c0;
+}
